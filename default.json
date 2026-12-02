@@ -39,6 +39,18 @@
       "matchManagers": ["terraform"],
       "matchDepTypes": ["helm_release"],
       "pinDigests": false
+    },
+    {
+      "groupName": "pinia",
+      "matchSourceUrls": ["https://github.com/vuejs/pinia"]
+    },
+    {
+      "groupName": "playwright",
+      "matchPackageNames": [
+        "playwright",
+        "@playwright/**",
+        "mcr.microsoft.com/playwright"
+      ]
     }
   ]
 }
