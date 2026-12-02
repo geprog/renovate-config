@@ -60,6 +60,19 @@
       "groupName": "Node.js",
       "matchDatasources": ["docker", "node-version"],
       "matchPackageNames": ["/(?:^|/)node$/"]
+    },
+    {
+      "description": "Keep @types/node on LTS majors, in step with the Node.js runtime",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@types/node"],
+      "versioning": "node"
+    },
+    {
+      "description": "Update the @types/node major together with the Node.js runtime",
+      "groupName": "Node.js",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@types/node"],
+      "matchUpdateTypes": ["major"]
     }
   ]
 }
