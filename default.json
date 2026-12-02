@@ -24,6 +24,9 @@
       "datasourceTemplate": "git-refs"
     }
   ],
+  "registryAliases": {
+    "registry.geprog.com/docker.io": "docker.io"
+  },
   "packageRules": [
     {
       "description": "Wait for releases to mature (npm is already covered by security:minimumReleaseAgeNpm from config:best-practices)",
@@ -51,6 +54,12 @@
         "@playwright/**",
         "mcr.microsoft.com/playwright"
       ]
+    },
+    {
+      "description": "Update the docker Node.js version and package.json engines together",
+      "groupName": "Node.js",
+      "matchDatasources": ["docker", "node-version"],
+      "matchPackageNames": ["/(?:^|/)node$/"]
     }
   ]
 }
